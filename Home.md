@@ -1,1 +1,1 @@
-Welcome to the My Grey wiki!
+Welcome to the Grey wiki!
